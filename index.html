@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Portfolio of Anjali Yadav, B.Tech Computer Science (Data Science) student in Lucknow.">
+  <title>Anjali Yadav | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <a class="logo" href="#home">Anjali Yadav</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="themes" role="group" aria-label="Colour theme">
+      <button class="swatch" data-theme="ocean" style="--a:#0e7490;--b:#ff7a59" aria-label="Ocean colour theme" aria-pressed="false" title="Ocean"></button>
+      <button class="swatch" data-theme="sunset" style="--a:#c2255c;--b:#ffa62b" aria-label="Sunset colour theme" aria-pressed="false" title="Sunset"></button>
+      <button class="swatch" data-theme="violet" style="--a:#6c4ab6;--b:#e0467c" aria-label="Violet colour theme" aria-pressed="false" title="Violet"></button>
+      <button class="swatch" data-theme="forest" style="--a:#15803d;--b:#f7b32b" aria-label="Forest colour theme" aria-pressed="false" title="Forest"></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Hi, I’m Anjali Yadav.<br>I build small web projects that work.</h1>
+        <p>B.Tech student in Computer Science (Data Science), learning to code by making games, tools and apps.</p>
+        <div class="hero-buttons">
+          <a class="btn primary" href="#projects">See my projects</a>
+          <a class="btn" href="https://github.com/anjaliyadav914019-source" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/anjali-yadav-b2a36537b" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="photo">
+        <span class="initials" aria-hidden="true">AY</span>
+        <!-- Put your photo in this folder and name it photo.jpg -->
+        <img src="photo.jpg" alt="Photo of Anjali Yadav" onerror="this.remove()">
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <h2>About me</h2>
+      <p class="lead">I’m a first-year Computer Science (Data Science) student in Lucknow. I like turning an idea into something I can click, play with and share, and every project here is built with HTML, CSS and JavaScript and put live on the web.</p>
+      <p class="lead">Right now I’m strengthening my core coding skills in C and Python, and practising data structures and algorithms alongside web development.</p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section alt" id="education">
+      <h2>Education</h2>
+      <div class="edu-card">
+        <h3>B.Tech in Computer Science (Data Science)</h3>
+        <p>S.R. Institute of Technology and Management, Lucknow (AKTU)</p>
+        <p class="muted">Expected graduation: 2029</p>
+      </div>
+    </section>
+
+    <!-- TOOLKIT -->
+    <section class="section" id="toolkit">
+      <h2>My toolkit</h2>
+      <div class="toolkit">
+        <div class="tool-group">
+          <h3>Languages</h3>
+          <ul class="chips"><li>C</li><li>Python</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        </div>
+        <div class="tool-group">
+          <h3>Core skills</h3>
+          <ul class="chips"><li>Coding concepts</li><li>Data structures</li><li>Algorithms</li></ul>
+        </div>
+        <div class="tool-group">
+          <h3>Tools</h3>
+          <ul class="chips"><li>VS Code</li><li>Git &amp; GitHub</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section alt" id="projects">
+      <h2>Projects</h2>
+      <p class="muted intro">Every project opens live in your browser. The code is on GitHub.</p>
+
+      <div class="projects">
+
+        <article class="project">
+          <div class="project-icon c1" aria-hidden="true">✊</div>
+          <h3>Rock Paper Scissors</h3>
+          <p>Play against the computer. First to 5 wins the match, with a live scoreboard.</p>
+          <ul class="chips small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="links">
+            <a class="btn primary" href="https://anjaliyadav914019-source.github.io/Rock-Paper-Scissors/" target="_blank" rel="noopener">Live demo</a>
+            <a class="btn" href="https://github.com/anjaliyadav914019-source/Rock-Paper-Scissors" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-icon c2" aria-hidden="true">❌</div>
+          <h3>Tic Tac Toe</h3>
+          <p>Play the computer or a friend. The computer blocks and wins when it can.</p>
+          <ul class="chips small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="links">
+            <a class="btn primary" href="https://anjaliyadav914019-source.github.io/Tic-tac-toe/" target="_blank" rel="noopener">Live demo</a>
+            <a class="btn" href="https://github.com/anjaliyadav914019-source/Tic-tac-toe" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-icon c3" aria-hidden="true">🧮</div>
+          <h3>Calculator</h3>
+          <p>A calculator with all basic operations, percentages, and keyboard support.</p>
+          <ul class="chips small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="links">
+            <a class="btn primary" href="https://anjaliyadav914019-source.github.io/calculator/" target="_blank" rel="noopener">Live demo</a>
+            <a class="btn" href="https://github.com/anjaliyadav914019-source/calculator" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-icon c4" aria-hidden="true">🆔</div>
+          <h3>ID Generator</h3>
+          <p>Create UUID, random or sortable IDs with an optional name prefix, then copy them in one tap.</p>
+          <ul class="chips small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="links">
+            <a class="btn primary" href="https://anjaliyadav914019-source.github.io/id-generator/" target="_blank" rel="noopener">Live demo</a>
+            <a class="btn" href="https://github.com/anjaliyadav914019-source/id-generator" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-icon c5" aria-hidden="true">🕒</div>
+          <h3>Clock</h3>
+          <p>A clock web project built while learning the basics of front-end development.</p>
+          <ul class="chips small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <div class="links">
+            <a class="btn primary" href="https://anjaliyadav914019-source.github.io/clock/" target="_blank" rel="noopener">Live demo</a>
+            <a class="btn" href="https://github.com/anjaliyadav914019-source/clock" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+
+      </div>
+      <p class="more"><a href="https://github.com/anjaliyadav914019-source?tab=repositories" target="_blank" rel="noopener">See all repositories on GitHub</a></p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <h2>Let’s connect</h2>
+      <p class="lead">Want to talk about a project or an opportunity? Reach out on LinkedIn or take a look at my code on GitHub.</p>
+      <div class="hero-buttons center">
+        <a class="btn primary" href="https://www.linkedin.com/in/anjali-yadav-b2a36537b" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/anjaliyadav914019-source" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Anjali Yadav</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
